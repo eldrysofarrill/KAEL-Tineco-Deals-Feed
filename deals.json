@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updatedAt": "2026-11-28T18:33:29.453062+00:00",
+  "updatedAt": "2026-11-28T23:59:37.113481+00:00",
   "source": "eBay Browse API",
   "marketplace": "EBAY_US",
   "seller": "tinecous",
@@ -52,7 +52,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/318813393170?_skw=Tineco+refurbished&hash=item4a3ac25112:g:jVEAAeSwvKppy5OA&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nSKeam1IlVqulyL1lVMtHn%2BwspXjN4Te2%2Bn%2BvM0HY%2Fv2PGM41jWWaZ5eoJqBpHBmzXd8hbJpa45I%2Fr%2FYM43g8QawYW2K1flkYRTvnphhR1JGqsFKKWanvK2aXg7YkZNtuE15ud%2BVT4S5%2FtRVY1%2BYfJBMU%2FNvdaCXODlkU9BSnIPt8dw4m%2FOrz%2BTz%2FOn%2BMgd646NQRG5JMHyJkAzsaZotpww9r%2BaALswNoxBwFHO50GfkfhEuz7vThw0GIReDK5IDoSJV6%2FJjBQzD2m0Q9dkyOxfaNXDFyeSVzIuF1Ga6Qvww%3D%3D",
+      "url": "https://www.ebay.com/itm/318813393170?_skw=Tineco+refurbished&hash=item4a3ac25112:g:jVEAAeSwvKppy5OA&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nSKeam1IlVqulyL1lVMtHn%2BwspXjN4Te2%2Bn%2BvM0HY%2Fv2PGM41jWWaZ5eoJqBpHBmzXd8hbJpa45I%2Fr%2FYM43g8QawYW2K1flkYRTvnphhR1JGqsFKKWanvK2aXg7YkZNtt5zc8OLbvgoFxsm8Fp78dQqPUpsxKA6d072UVb0rAqYcam7UvQXheAcl2%2BP4uQ4jT5oqoy%2FrbqHQ2b1iZh0Y7RzYD1WXtvs6NatjGiW%2FQyShM3GFeDiGfw1Dqkollmq7SaltxdqglLJ%2BKxbqmV7l0whOMLUZ4N5%2Fdt3%2FFu53QzMg%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/jVEAAeSwvKppy5OA/s-l225.jpg"
     },
     {
@@ -84,7 +84,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/317858455654?_skw=Tineco+refurbished&hash=item4a01d72066:g:KPgAAeSwTgppiYK0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7klTqruqbjP5h%2F2UuIhnlAgkoG6iYdGw7fGmSKQdBA1uLVXFNVphbcSyLx1IFWOLJYN8oG40RLt8gZzyQ%2BCiiFyzS2uV3nay5bhb8MyJKhd6rNiZCyryYCa%2FJovIB2r5%2B%2FN3BPALzI9pAW8BituAJDHBpkQar146YEJtdM%2FTojJOtUBeFT3vmRqje9bEwRHFFspFNdj%2Frsy9NYfYqMvpK1iBOlzQuiH2EuGcUgFNu5AKBvn89TwKBKogVk4JDuy0Z6FbJehSKgNKW2yVyps8dDZ8hrmHBzXoKA4OzGwyWmy3g%3D%3D",
+      "url": "https://www.ebay.com/itm/317858455654?_skw=Tineco+refurbished&hash=item4a01d72066:g:KPgAAeSwTgppiYK0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7klTqruqbjP5h%2F2UuIhnlAgkoG6iYdGw7fGmSKQdBA1uLVXFNVphbcSyLx1IFWOLJYN8oG40RLt8gZzyQ%2BCiiFyzS2uV3nay5bhb8MyJKhd6rNiZCyryYCa%2FJovIB2r5%2B%2B6SBWSHtYqNePOITf8gjt83Wac1IOHpFbO3J3WD8%2BjGal2jSO536%2F89cxEd0HuB1CevrfI6giT2VYuFb3rmDYozjnJPlVMZki2RYfymQf9iuFy5q05z5TtzGwkVQcp%2BCzt6uMy0TsJ%2FefDNPaps40V9eS%2Fygt6JnqY3y50uHvilA%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/KPgAAeSwTgppiYK0/s-l225.jpg"
     },
     {
@@ -132,7 +132,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/318608635457?_skw=Tineco+refurbished&hash=item4a2e8df641:g:AMIAAeSwa5xp-~sI&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nbBBc%2FTFym2vu7XJhNJLBEM1aZNDJMKChd9kIfcVXsWYUR09XBXuaUrjYpQ5EF%2Bd5%2BtYdiev%2F7Q1dw1D7huf4YYGh0QXQSYP2RQnYkwKCmQxe7ln8MbMaAvdf2GAZL9778QORs1AfjoR4Z9hginOWm%2BeJdUvqZJt6Pv1%2BCSD9KtdAklTHlp%2BFcB61emZ42y5d4Rejc5aUVcc5ymKy%2FEVWJSzSRxEYWcjThJX6cuZwKg3S%2BL0m3IVIbz2CZUwtuUJaYv40akhsB8eCaID245X9F1ygBYPo1dzl%2B68ZefUSijw%3D%3D",
+      "url": "https://www.ebay.com/itm/318608635457?_skw=Tineco+refurbished&hash=item4a2e8df641:g:AMIAAeSwa5xp-~sI&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nbBBc%2FTFym2vu7XJhNJLBEM1aZNDJMKChd9kIfcVXsWYUR09XBXuaUrjYpQ5EF%2Bd5%2BtYdiev%2F7Q1dw1D7huf4YYGh0QXQSYP2RQnYkwKCmQxe7ln8MbMaAvdf2GAZL977v2RpKZGh8nyRmOv71%2FRI2St88GvvZTZ6hi3ScWX8OUeoVI%2BC1FsrWlvp5waWfstl30BdTP2qwTfJIPCVZwp4OFd17M37%2Fh0qTnXzi1pxfVGfpE186TjmaZTIq4eXRePaylRQQs3kRXC8wfR1JbhqLsKGSvnFay7buO7%2FQqRfIjQ%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/AMIAAeSwa5xp-~sI/s-l225.jpg"
     },
     {
@@ -180,7 +180,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/860178719758?_skw=Tineco+refurbished&hash=itemc846a5a40e:g:WpwAAeSw9mxrCALq",
+      "url": "https://www.ebay.com/itm/860178719758?_skw=Tineco+refurbished&hash=itemc846a5a40e:g:WpwAAeSw9mxrCALq&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k80zs6%2FEWYOUs8CZpZYuKgxljapO0IQgvR9Bhr%2BcR43MWnmD6m6JvgcL9ROYI4Tm78s9V%2FtOtPXPEPdOvGONuQIe80LLw0fjx9Elk%2B%2FBTxEIewfA6vpUr0RcLugIyrOB7QIU0p6EDYrhRLcD8cLWsZg%2ByPbUFZSnakPNI%2Bd8PPNDPZuRbPyo0iEjCuVqXeMAegQg8zfTcg59f3yVt6a0VJ2RvXeJOC5iOTYDOSN%2FNMUkZrcBjx6PfKo2erVav8DyTqBJwIjBre5L1rFFNSTbRo9oSiNc8VJE3iGnAisBQvhg%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/WpwAAeSw9mxrCALq/s-l225.jpg"
     },
     {
@@ -196,7 +196,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/317808260652?_skw=Tineco+refurbished&hash=item49fed9362c:g:RD4AAeSwH-1peH08&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m88sycF4TCj5kXmSzy3XgPFoTfOS8cV3FD73iMTb0b4Lg5mTl0zEYlCydYoD%2Byh7gKW16q5IueiEEELf%2BXTJ%2FWmYKSwOHpjDwwtq53SvH1yOETyMru5ZmUEsRVr8favdOaFMO5KsC2tf7s2yzw9vv%2BXpxRbX89RmkTsoIBnXSzANdCIM3D99%2FwSsqpQen1eLNlkQy8wRpYQOcKxJAppHCn8VoKTzsWQ0HD1N0BVHoemz9mNB3bTnDyvewuRzX44QYhl5%2BEC27a1MitsavDPCJwqWOtVdmnAuX5DLFe%2BXpKig%3D%3D",
+      "url": "https://www.ebay.com/itm/317808260652?_skw=Tineco+refurbished&hash=item49fed9362c:g:RD4AAeSwH-1peH08",
       "imageUrl": "https://i.ebayimg.com/images/g/RD4AAeSwH-1peH08/s-l225.jpg"
     },
     {
@@ -228,7 +228,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/860147839523?_skw=Tineco+refurbished&hash=itemc844ce7223:i:860147839523&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mmpAf9xndu18%2FaZo26qFK6aJG5LfPNztxlxk%2FHw828pRXdTGUQRRbgrVXex6pbVUF8Fce0VVK%2Fvz7l9n7rA7EyF%2FhjKHPKEKN1V9ne0frOSbbLj%2B88ObjJSyjzs3qQ1OCDEYc41IUTdVQ%2F13LvuRHuE1SV%2BeQiXJQgF1bzMM1Kt%2FOhz2%2BEG4%2BDY8cDAhEEZ9i3F6VHsZrnHHMXlhvsMAIUEjveRHEj39mMj77ls82yc7JDIJ--mtk2sHqi1A5qqwfwjvJZ6wVrMEEt%2FvoJKCeLA1xwdxW%2Ft5PT75FKt2RU5g%3D%3D",
+      "url": "https://www.ebay.com/itm/860147839523?_skw=Tineco+refurbished&hash=itemc844ce7223:i:860147839523&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mmpAf9xndu18%2FaZo26qFK6aJG5LfPNztxlxk%2FHw828pRXdTGUQRRbgrVXex6pbVUF8Fce0VVK%2Fvz7l9n7rA7EyF%2FhjKHPKEKN1V9ne0frOSbbLj%2B88ObjJSyjzs3qQ1OClPdn%2FGfFhAZ1Ob3FJ8Dlg8stHCcHNpdmTfhAkCnplgyGhRHQAQuCyXfsuj29Qsihyq%2F1rfijrPttlK5EzZg7k80Kytdz17v0BpbWijMQggJ2ymTOXC5m9iFuWeGKpb7So2aBtCkKA7rdXvyuahBdKElZrNHv68ZPt6Wxj3cokMw%3D%3D",
       "imageUrl": ""
     },
     {
