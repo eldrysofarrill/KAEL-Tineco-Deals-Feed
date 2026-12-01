@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "updatedAt": "2026-11-30T13:25:25.318059+00:00",
+  "updatedAt": "2026-12-01T04:00:01.819887+00:00",
   "source": "eBay Browse API",
   "marketplace": "EBAY_US",
   "seller": "tinecous",
   "query": "Tineco refurbished",
-  "count": 12,
+  "count": 11,
   "items": [
     {
       "itemId": "v1|860025320729|0",
@@ -68,24 +68,8 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/317858455654?_skw=Tineco+refurbished&hash=item4a01d72066:g:KPgAAeSwTgppiYK0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7klTqruqbjP5h%2F2UuIhnlAgkoG6iYdGw7fGmSKQdBA1uLVXFNVphbcSyLx1IFWOLJYN8oG40RLt8gZzyQ%2BCiiFyzS2uV3nay5bhb8MyJKhd6rNiZCyryYCa%2FJovIB2r5%2B9hGuRLvRW%2F4uUGjfAW3lI5jFU%2Fb%2F3iQbvXDH%2FTPyPe%2FKsUUC6eQNfNzJAIpq0hjngo1iHqNzatdtetjWuVRql9exJw7RujwTLAmcCPPspm0IS7VYW3qVuxWZUyIEvF%2Fd2TH2kJiPB8lTuLCjZ60WIrbomizueGtNvBUr9g3CaHNQ%3D%3D",
+      "url": "https://www.ebay.com/itm/317858455654?_skw=Tineco+refurbished&hash=item4a01d72066:g:KPgAAeSwTgppiYK0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7klTqruqbjP5h%2F2UuIhnlAgkoG6iYdGw7fGmSKQdBA1uLVXFNVphbcSyLx1IFWOLJYN8oG40RLt8gZzyQ%2BCiiFyzS2uV3nay5bhb8MyJKhd6rNiZCyryYCa%2FJovIB2r5%2B%2FLUY8Yae13SUUVoaX5HsCz4FVAKsL5rWAkxlp4q0Wb99jl7jDO2R05Er8oHa4EviipkQ%2B64JPmiDdFtFeALfjJ7LUxag8wHPCH2HVUtWRHdEcpAolhC8hO5DwIqmkgCoUYHpo07Vci2udGG278nz2YQQpPG2qk8Lr3h9zUkTpRFA%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/KPgAAeSwTgppiYK0/s-l225.jpg"
-    },
-    {
-      "itemId": "v1|860025303838|0",
-      "title": "Tineco PURE ONE A50S Pet Cordless Stick Vacuum Cleaner, 185W Suction",
-      "model": "TINECO",
-      "modelCode": "",
-      "price": 129.0,
-      "currency": "USD",
-      "originalPrice": 169.0,
-      "discountPercent": 24.0,
-      "condition": "Certified - Refurbished",
-      "conditionId": "2000",
-      "seller": "tinecous",
-      "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/860025303838?_skw=Tineco+refurbished&hash=itemc83d80b31e:g:LpgAAeSwMwxqyJ5v",
-      "imageUrl": "https://i.ebayimg.com/images/g/LpgAAeSwMwxqyJ5v/s-l225.jpg"
     },
     {
       "itemId": "v1|318639662344|0",
@@ -104,6 +88,22 @@
       "imageUrl": "https://i.ebayimg.com/images/g/yoIAAeSw3QFqZsVF/s-l225.jpg"
     },
     {
+      "itemId": "v1|860025303838|0",
+      "title": "Tineco PURE ONE A50S Pet Cordless Stick Vacuum Cleaner, 185W Suction",
+      "model": "TINECO",
+      "modelCode": "",
+      "price": 129.0,
+      "currency": "USD",
+      "originalPrice": 169.0,
+      "discountPercent": 24.0,
+      "condition": "Certified - Refurbished",
+      "conditionId": "2000",
+      "seller": "tinecous",
+      "sellerFeedbackPercent": "99.6",
+      "url": "https://www.ebay.com/itm/860025303838?_skw=Tineco+refurbished&hash=itemc83d80b31e:g:LpgAAeSwMwxqyJ5v",
+      "imageUrl": "https://i.ebayimg.com/images/g/LpgAAeSwMwxqyJ5v/s-l225.jpg"
+    },
+    {
       "itemId": "v1|318608635457|0",
       "title": "Tineco Pure ONE S30 Cordless Vacuum Cleaner, 150AW Powerful Suction, Zero Tangle",
       "model": "TINECO",
@@ -120,22 +120,6 @@
       "imageUrl": "https://i.ebayimg.com/images/g/AMIAAeSwa5xp-~sI/s-l225.jpg"
     },
     {
-      "itemId": "v1|317858358252|0",
-      "title": "Tineco Floor ONE STRETCH S6 Wet Dry Vacuum Cleaner, 180°Lay-flat",
-      "model": "FLOOR ONE STRETCH S6",
-      "modelCode": "",
-      "price": 189.0,
-      "currency": "USD",
-      "originalPrice": 229.0,
-      "discountPercent": 17.0,
-      "condition": "Certified - Refurbished",
-      "conditionId": "2000",
-      "seller": "tinecous",
-      "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/317858358252?_skw=Tineco+refurbished&hash=item4a01d5a3ec:g:DSoAAeSwRytpiXd5",
-      "imageUrl": "https://i.ebayimg.com/images/g/DSoAAeSwRytpiXd5/s-l225.jpg"
-    },
-    {
       "itemId": "v1|317808260652|0",
       "title": "Tineco Floor ONE S7 Stretch Ultra Cordless Wet Dry Vacuum Cleaner",
       "model": "FLOOR ONE S7",
@@ -148,7 +132,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/317808260652?_skw=Tineco+refurbished&hash=item49fed9362c:g:RD4AAeSwH-1peH08&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m88sycF4TCj5kXmSzy3XgPFoTfOS8cV3FD73iMTb0b4Lg5mTl0zEYlCydYoD%2Byh7gKW16q5IueiEEELf%2BXTJ%2FWmYKSwOHpjDwwtq53SvH1yOETyMru5ZmUEsRVr8favdNsQ7FvMN9KQhQh3KJgk5cy86G4XrwHEu%2BP5YZKP8XWzviyXFI8IRjgmMrTwyweE3ahBOjdqAUbF8qXh1JnA2z6DbtIQ6y%2BbU7bTlerkEKfCa%2FKPPSWiXSVAzIz%2BdTQptSd1yFWmNnffYhJk%2FxGUXeNVcc9o5xFFYM6RKKFk475LQ%3D%3D",
+      "url": "https://www.ebay.com/itm/317808260652?_skw=Tineco+refurbished&hash=item49fed9362c:g:RD4AAeSwH-1peH08&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m88sycF4TCj5kXmSzy3XgPFoTfOS8cV3FD73iMTb0b4Lg5mTl0zEYlCydYoD%2Byh7gKW16q5IueiEEELf%2BXTJ%2FWmYKSwOHpjDwwtq53SvH1yOETyMru5ZmUEsRVr8favdPPTFS90kLjSfw95%2BfBxEffnGMlG35SpR12fMtX%2Fov9TzNCwqLEcXKT%2BPhDO9%2FFEELC%2BjxwBU16sXRKOmBySH8li%2F3oq%2BGemJG8S8A31plQsQHX9t06KfdJeApNQTBz5YScSdsR9BdhwLL0WZEQdlrzrJPOz6vD5TOHskDanNKWNg%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/RD4AAeSwH-1peH08/s-l225.jpg"
     },
     {
@@ -180,7 +164,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/860147839523?_skw=Tineco+refurbished&hash=itemc844ce7223:i:860147839523&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mmpAf9xndu18%2FaZo26qFK6aJG5LfPNztxlxk%2FHw828pRXdTGUQRRbgrVXex6pbVUF8Fce0VVK%2Fvz7l9n7rA7EyF%2FhjKHPKEKN1V9ne0frOSbbLj%2B88ObjJSyjzs3qQ1OAvyT9wQLVDQAwFRClbr%2B6ZtjxG1DqTWPLD3yvNYr8dCWSSmPa6n4d3RU7hpc5ohNxNSJFGnIQ4fmGRuaKGBcmakOgLkDml6MelNJ7t%2B8i%2F0dkpOCEP60weYyNPl%2FmuisUilm%2Ft0JrBTxH79zjc3CvqcHzNPC0uoNTx9RH7Ne20Hg%3D%3D",
+      "url": "https://www.ebay.com/itm/860147839523?_skw=Tineco+refurbished&hash=itemc844ce7223:i:860147839523&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mmpAf9xndu18%2FaZo26qFK6aJG5LfPNztxlxk%2FHw828pRXdTGUQRRbgrVXex6pbVUF8Fce0VVK%2Fvz7l9n7rA7EyF%2FhjKHPKEKN1V9ne0frOSbbLj%2B88ObjJSyjzs3qQ1OBeWygcanceloDav5HAPjPPLqu%2BXPQA2zbgdwpUI%2BUJpeBPcdKHdbNsSE4929q4a8epSxhW5jNwisEktuz3nezDXRHvKjQPzwiATCcp%2FtMar8G4ECSE8hlFgNy0OfxzaI%2FqZQk%2BeoszLslgBgRLS4plZPJX7UJ5AN5KbFEcrT7AUA%3D%3D",
       "imageUrl": ""
     },
     {
