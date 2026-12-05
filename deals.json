@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-05T17:46:20.072101+00:00",
+  "updatedAt": "2026-12-05T23:30:52.419718+00:00",
   "source": "eBay Browse API",
   "marketplace": "EBAY_US",
   "seller": "tinecous",
   "query": "Tineco refurbished",
-  "count": 6,
+  "count": 5,
   "items": [
     {
       "itemId": "v1|317870929429|0",
@@ -24,22 +24,6 @@
       "imageUrl": "https://i.ebayimg.com/images/g/bt4AAeSwdzRpjZpo/s-l225.jpg"
     },
     {
-      "itemId": "v1|318639662344|0",
-      "title": "Tineco PURE ONE S15 Essentials Cordless Smart Vacuum – Powerful, Lightweight",
-      "model": "TINECO",
-      "modelCode": "",
-      "price": 129.0,
-      "currency": "USD",
-      "originalPrice": 179.0,
-      "discountPercent": 28.0,
-      "condition": "Certified - Refurbished",
-      "conditionId": "2000",
-      "seller": "tinecous",
-      "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/318639662344?_skw=Tineco+refurbished&hash=item4a30676508:g:yoIAAeSw3QFqZsVF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7noeFDRJmdFs%2FdPv4OIIFjWw4dNjBEt9r3oUNhpW50FtUNRUNpk8wzPMsHb3KT%2BKHPLreQVSjv3vdko%2F%2B58AbWuMRfRMMNjklLNnBXU%2Fib9AzKRNI5H%2FafOXrO6y%2F2%2BEE1rfW4QFMK72TbNaJtsB94pbR9xFlKMCO3K6rqIZuMjeV6XR%2B%2FC28VI0k2Xt%2BQYFX41%2Fj1fKsqOAU6l14t4qrj7oDRAmoiTLmvseZ%2FFsl1wsZQnw1MYlFa9jHUkwrBB56zJGmXrQyLCCj1gCX8qMgrYp5KHI9LUva0DR8ogP%2FjrBA%3D%3D",
-      "imageUrl": "https://i.ebayimg.com/images/g/yoIAAeSw3QFqZsVF/s-l225.jpg"
-    },
-    {
       "itemId": "v1|318608635457|0",
       "title": "Tineco Pure ONE S30 Cordless Vacuum Cleaner, 150AW Powerful Suction, Zero Tangle",
       "model": "TINECO",
@@ -52,7 +36,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/318608635457?_skw=Tineco+refurbished&hash=item4a2e8df641:g:AMIAAeSwa5xp-~sI",
+      "url": "https://www.ebay.com/itm/318608635457?_skw=Tineco+refurbished&hash=item4a2e8df641:g:AMIAAeSwa5xp-~sI&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nbBBc%2FTFym2vu7XJhNJLBEM1aZNDJMKChd9kIfcVXsWYUR09XBXuaUrjYpQ5EF%2Bd5%2BtYdiev%2F7Q1dw1D7huf4YYGh0QXQSYP2RQnYkwKCmQxe7ln8MbMaAvdf2GAZL974JvCcp3Pzg5IBWgtzDmUFm%2B21MqeclcXndvPxW0uYLIYkjYyDSK1eg7mmGzckET4ratFc78f9c9EovIVhDVxQTvugfwrWWKLh1EADE2a2kRZD8C8kdp3jvR34yNi8kwdJPq4SjiYhpet3cfcOLKfQxm%2FculNpPARHoJC%2FLGo02LA%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/AMIAAeSwa5xp-~sI/s-l225.jpg"
     },
     {
@@ -84,7 +68,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/860148024623?_skw=Tineco+refurbished&hash=itemc844d1452f:g:GKYAAeSw1spq-qgY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lhOidyNy4kxpKVxdWTHN81I8pK%2F34tmI1FBYKSMNhEoNFeF835vjIqmMPy9nawXAKJIjxbtYrmpjLIqJkEMk8YMqrTguMoBRysfY9%2FFC%2FrQTIzX4iCrTjTigOoszJ%2Bab7tUj4lOvNTNwDic507UkdfgqSYwYtgrq8nhRR%2F7fp9h2k6xhxE4jX51KcaN6CJTozM4g1NhIf1CddF%2FWFxcLOaFxtTPijQSXULxwvWnjtR4akoW%2BdvV%2BLKwn%2FZLfEed5NMAZSEoQKWMu5UGERC4k%2B4tLogS5xsDrJCPz5KkwPvCg%3D%3D",
+      "url": "https://www.ebay.com/itm/860148024623?_skw=Tineco+refurbished&hash=itemc844d1452f:g:GKYAAeSw1spq-qgY&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lhOidyNy4kxpKVxdWTHN81I8pK%2F34tmI1FBYKSMNhEoNFeF835vjIqmMPy9nawXAKJIjxbtYrmpjLIqJkEMk8YMqrTguMoBRysfY9%2FFC%2FrQTIzX4iCrTjTigOoszJ%2Bab6yNuYXtBJgILRGWp9sWQ1GYcYsSBoMWT1na8oD5Rw3GT3aYxgdndpW2ONBuiJ0mQX9pNyasS93wRM%2FHyLDGIcvN2yO7g9VGn3STQo38Tu1BryOwFotwchV3evoJ4UDM1eLjC%2FihJei6DQD5FmvklDLWF4fipqqwvJMfxtyFW3%2Frw%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/GKYAAeSw1spq-qgY/s-l225.jpg"
     },
     {
@@ -100,7 +84,7 @@
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/860147839523?_skw=Tineco+refurbished&hash=itemc844ce7223:i:860147839523&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mmpAf9xndu18%2FaZo26qFK6rd6mYr3sXS1bLDCywdrZIcGt8tcWiLhmnnqqh%2BFw3iudUcHpsIyQ%2FbBNujDaa979Vrrw3NDDhLkIS%2FFvPKhTIgK%2B4k1PD6eBxao41SOcgIhBWL52hiYTAAmxeBKBpki5cmw3x3HngnBzV4Y7YhFKPjFOKaqmPVA%2FRnzUcRFI9lJ%2FpaAdFXdHkiFYBZQkJJ2cECUzIE%2Frso9607ivmz4v90b6GgK8gHBSIcELjxEZoO3jtalYOFZmGSt115Vp75Z7ZYQZwz5UoEQob6SSMfnqAA%3D%3D",
+      "url": "https://www.ebay.com/itm/860147839523?_skw=Tineco+refurbished&hash=itemc844ce7223:i:860147839523&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mmpAf9xndu18%2FaZo26qFK6rd6mYr3sXS1bLDCywdrZIcGt8tcWiLhmnnqqh%2BFw3iudUcHpsIyQ%2FbBNujDaa979Vrrw3NDDhLkIS%2FFvPKhTIgK%2B4k1PD6eBxao41SOcgIhadQMseCX42A5zvUdVMhiPXnoYReFj3g8XIAB6wud%2BRu7GCklMqJZRFu0TeSPZkAN7Vs9ZJNQJUubbYp%2FbzW2tkCAJVF%2BJznRyRva6tkxdGsoPlMR3U5F3tFD0TfH2HEDQmHNI8c9dP9rIMyo1m1ASngf8yBuxHhIwecRy2zTjMQ%3D%3D",
       "imageUrl": ""
     }
   ]
