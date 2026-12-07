@@ -1,43 +1,43 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-07T02:52:15.474989+00:00",
+  "updatedAt": "2026-12-07T12:15:25.639759+00:00",
   "source": "eBay Browse API",
   "marketplace": "EBAY_US",
   "seller": "tinecous",
   "query": "Tineco refurbished",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "itemId": "v1|318608635457|0",
       "title": "Tineco Pure ONE S30 Cordless Vacuum Cleaner, 150AW Powerful Suction, Zero Tangle",
       "model": "TINECO",
       "modelCode": "",
-      "price": 129.0,
+      "price": 159.0,
       "currency": "USD",
-      "originalPrice": 159.0,
-      "discountPercent": 19.0,
+      "originalPrice": 0.0,
+      "discountPercent": 0.0,
       "condition": "Certified - Refurbished",
       "conditionId": "2000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/318608635457?_skw=Tineco+refurbished&hash=item4a2e8df641:g:AMIAAeSwa5xp-~sI&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nbBBc%2FTFym2vu7XJhNJLBEM1aZNDJMKChd9kIfcVXsWYUR09XBXuaUrjYpQ5EF%2Bd5%2BtYdiev%2F7Q1dw1D7huf4YYGh0QXQSYP2RQnYkwKCmQxe7ln8MbMaAvdf2GAZL975fx6H28Zc%2FYrdf1aL83%2Bdr99SOJ6w21Wd2u4GyH10Dw%2Foj84HqpRjOGgY0JkAzrMncjTlVLxLHPQc%2FW00bDHI2Iln3BEqNAPt98XTd2Dmei%2BHKEqB%2FarjeCMATvI0NFqloEoSh1y8OGR%2BScMgohX6xh%2BWP597oSeAfP%2BbNRxhEXw%3D%3D",
+      "url": "https://www.ebay.com/itm/318608635457?_skw=Tineco+refurbished&hash=item4a2e8df641:g:AMIAAeSwa5xp-~sI&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nbBBc%2FTFym2vu7XJhNJLBEM1aZNDJMKChd9kIfcVXsWYUR09XBXuaUrjYpQ5EF%2Bd5%2BtYdiev%2F7Q1dw1D7huf4YYGh0QXQSYP2RQnYkwKCmQxe7ln8MbMaAvdf2GAZL976ypdkU8aByStXyQhb1%2FJVDRJ7x%2F3hz33euosdB28sPr9CzON8MO3%2BeAv4uvYieRF4uwp8gfgulQqOlzdTlls7kWZ19sLfADj8l6eA2xPFsHu0kxfg4jlK7d%2FhQZ64BALHJ9k%2FFGn4wtLCInTx7%2B7Pv7wtV%2BhIRqjOiOm7YZsXT9w%3D%3D",
       "imageUrl": "https://i.ebayimg.com/images/g/AMIAAeSwa5xp-~sI/s-l225.jpg"
     },
     {
-      "itemId": "v1|860148024623|0",
-      "title": "Tineco Floor One S9 Artist Pro Wet Dry Vacuum Cleaner, 25kPa Suction, 360° Smoot",
+      "itemId": "v1|860127208958|0",
+      "title": "Tineco CARPET ONE Spot Smart Cordless Carpet and Upholstery Spot Cleaner",
       "model": "TINECO",
       "modelCode": "",
-      "price": 379.0,
+      "price": 299.0,
       "currency": "USD",
-      "originalPrice": 529.0,
-      "discountPercent": 28.0,
-      "condition": "Certified - Refurbished",
-      "conditionId": "2000",
+      "originalPrice": 0.0,
+      "discountPercent": 0.0,
+      "condition": "New",
+      "conditionId": "1000",
       "seller": "tinecous",
       "sellerFeedbackPercent": "99.6",
-      "url": "https://www.ebay.com/itm/860148024623?_skw=Tineco+refurbished&hash=itemc844d1452f:g:GKYAAeSw1spq-qgY",
-      "imageUrl": "https://i.ebayimg.com/images/g/GKYAAeSw1spq-qgY/s-l225.jpg"
+      "url": "https://www.ebay.com/itm/860127208958?_skw=Tineco+refurbished&hash=itemc84393a5fe:g:uBYAAeSw3Wtq8YAh&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lSi%2BB5Pb7tjpNbetSvxHrtJnW4RT7mbwNQhbcEDQ5%2FeC3gHu2S5f6DF%2BPiG%2FSrUUBcAeGJLpodWkafVP8foazheN%2Fx4h1kylrgnurKfXVeMqUul2nMbrIPoaQIk6NlyDRF4V7C3SJQ%2BphXIB5lPq1gJ%2FIAJYjrax0JC4f%2BrgGkrkKD7%2Fgfii4MddAiCcLdzPJ73qgC8g9IQgBiX9qOCtz1r1m4WLRDeIgIRLez301qbpmI0wl53lfORp%2BNHrIGZAjP3pEU762xAOnGPTjqIRTyQstXN2kpNTcgLh9mKYyUrQ%3D%3D",
+      "imageUrl": "https://i.ebayimg.com/images/g/uBYAAeSw3Wtq8YAh/s-l225.jpg"
     },
     {
       "itemId": "v1|860199569267|0",
@@ -54,6 +54,22 @@
       "sellerFeedbackPercent": "99.6",
       "url": "https://www.ebay.com/itm/860199569267?_skw=Tineco+refurbished&hash=itemc847e3c773:g:TjIAAeSw1OxrEShs",
       "imageUrl": "https://i.ebayimg.com/images/g/TjIAAeSw1OxrEShs/s-l225.jpg"
+    },
+    {
+      "itemId": "v1|860148024623|0",
+      "title": "Tineco Floor One S9 Artist Pro Wet Dry Vacuum Cleaner, 25kPa Suction, 360° Smoot",
+      "model": "TINECO",
+      "modelCode": "",
+      "price": 529.0,
+      "currency": "USD",
+      "originalPrice": 0.0,
+      "discountPercent": 0.0,
+      "condition": "Certified - Refurbished",
+      "conditionId": "2000",
+      "seller": "tinecous",
+      "sellerFeedbackPercent": "99.6",
+      "url": "https://www.ebay.com/itm/860148024623?_skw=Tineco+refurbished&hash=itemc844d1452f:g:GKYAAeSw1spq-qgY",
+      "imageUrl": "https://i.ebayimg.com/images/g/GKYAAeSw1spq-qgY/s-l225.jpg"
     }
   ]
 }
