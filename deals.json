@@ -1,12 +1,28 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T03:58:46.730580+00:00",
+  "updatedAt": "2026-12-21T11:29:43.569779+00:00",
   "source": "eBay Browse API",
   "marketplace": "EBAY_US",
   "seller": "tinecous",
   "query": "Tineco refurbished",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "itemId": "v1|860127208958|0",
+      "title": "Tineco CARPET ONE Spot Smart Cordless Carpet and Upholstery Spot Cleaner",
+      "model": "TINECO",
+      "modelCode": "",
+      "price": 299.0,
+      "currency": "USD",
+      "originalPrice": 0.0,
+      "discountPercent": 0.0,
+      "condition": "New",
+      "conditionId": "1000",
+      "seller": "tinecous",
+      "sellerFeedbackPercent": "99.6",
+      "url": "https://www.ebay.com/itm/860127208958?_skw=Tineco+refurbished&hash=itemc84393a5fe:g:uBYAAeSw3Wtq8YAh&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiInCjOUl0B5ctyzsvfdiX0g85OzZ42JvWk3Bf5TtDhdWRJbGsUO5wMe6f8YvKfzt7ruD2UtLQMAGPwSzJQikt7EVipDz5VrmPjl8Crmp8WRImk%2Bg5tWu9NXfFXw4yPzkak5M%2FgWR%2B41m99lpRSLQXdoonbOjYIfZKK2HQ8tpZQv5Qmto%2BlDFZ6IsxrAVIkKSwJoapF8CD%2BJJuE7NGB2vMPrxCHFFgmaQAQ3hRCohUKxMzFhnoYUVyyf8F969Yz%2F0DfHUBKgzf4S1JmFFv0Tq6iq3GNMj65CReo6U5rl5gezsg%3D%3D",
+      "imageUrl": "https://i.ebayimg.com/images/g/uBYAAeSw3Wtq8YAh/s-l225.jpg"
+    },
     {
       "itemId": "v1|860199569267|0",
       "title": "Tineco Floor ONE S7 Master Wet Dry Vacuum Cleaner, 23kPa Suction Vacuum Mop",
